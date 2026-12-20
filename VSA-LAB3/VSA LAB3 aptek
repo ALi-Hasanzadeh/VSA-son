@@ -1,0 +1,76 @@
+#include <iostream>
+#include <queue>
+#include <string>
+
+using namespace std;
+
+struct Musteri {
+    string ad;
+    string derman;
+};
+
+class Aptek {
+private:
+    queue<Musteri> novbe; 
+
+public:
+    // mushterini novbeye elave edirik
+    void elaveEt(string ad, string derman) {
+        Musteri m;
+        m.ad = ad;
+        m.derman = derman;
+        novbe.push(m);
+        cout << ad << " novbeye yazildi. Derman: " << derman << endl;
+    }
+
+    // ilk geleni yola saliriq
+    void cixar() {
+        if (novbe.empty()) {
+            cout << "Novbede hec kim yoxdur!" << endl;
+            return;
+        }
+
+        Musteri m = novbe.front();
+        novbe.pop();
+        
+        cout << m.ad << " dermanini aldi (" << m.derman << ") ve getdi." << endl;
+    }
+
+    // ekrana cixarmaq ucun
+    void goster() {
+        if (novbe.empty()) {
+            cout << "Hazirda aptekde adam yoxdur." << endl;
+            return;
+        }
+
+        cout << "\n--- Novbedekiler ---" << endl;
+
+        // queue uzerinde iterasiya olmur deye while ile copy-den silerek cap edirik
+        queue<Musteri> temp = novbe;
+        int sira = 1;
+        
+        while (!temp.empty()) {
+            cout << sira << ". " << temp.front().ad << " - " << temp.front().derman << endl;
+            temp.pop();
+            sira++;
+        }
+        cout << "--------------------\n" << endl;
+    }
+};
+
+int main() {
+    Aptek a;
+
+    // test ucun elave edek
+    a.elaveEt("Eli", "Parasetamol");
+    a.elaveEt("Aysel", "Vitamin C");
+    a.elaveEt("Murad", "Aspirin");
+
+    a.goster();
+
+    a.cixar(); // Eli getmelidir
+    
+    a.goster();
+
+    return 0;
+}
