@@ -65,3 +65,16 @@ Hər ölçü üçün eyni müraciətlər və eyni 1 000 FİN sorğusu hər iki s
 Əsas məhdudiyyət heap və heş yanaşmasının giriş tutumunu əvvəlcədən bilməsidir. Həmçinin sadə heş funksiyası müəyyən açar dəstlərində toqquşmaları artıra bilər. `N > 10^7` olduqda cədvəli doluluğa görə mərhələli böyütmək və tarixçəni diskdə indeksləmək yaddaş yükünü azaltmağa kömək edər. Təcililik dərəcəsi 1–10 aralığında sabit qalsa, vaxt ardıcıllığını qoruyan 10 ayrı növbə də ölçülə bilən alternativdir.
 
 Kodun, izahların və ölçmə sənədlərinin hazırlanmasında Codex istifadə olunub. Testlər və vaxt ölçmələri C++ proqramını icra etməklə aparılıb.
+
+### AI ilə iş zamanı verilmiş istəklərin xülasəsi
+
+- Variant A-nın C++ kodunun sadə quruluşda hazırlanması və əsas addımların ətraflı şərhlərlə izah edilməsi.
+- Testlərin, mürəkkəblik analizinin və ölçmə nəticələrinin Azərbaycan dilində README-də cədvəl və qrafiklə təqdim edilməsi.
+
+### Öyrənmə üçün sonradan hazırlanmış nümunə suallar
+
+- Bu C++17 layihəsində müraciətləri saxlamaq, sintetik test məlumatı yaratmaq və icra vaxtını ölçmək üçün hansı standart başlıqlar lazımdır? `<vector>`, `<random>` və `<chrono>` bu işlərdə hansı rolu oynayır?
+- Kompilyator `std::runtime_error` ifadəsini tanımırsa, xəta mesajına əsasən hansı standart başlığı yoxlamaq lazımdır? Dəyişiklikdən sonra proqramı necə yenidən yoxlamaq olar?
+- Eyni bal və qeydiyyat vaxtı olan iki müraciət səhv sırada çıxırsa, müqayisə funksiyasını təcrid edən ən kiçik test necə qurula bilər?
+
+Bu suallar layihəni öyrənmək və oxşar xətaları araşdırmaq üçün əlavə edilib.
