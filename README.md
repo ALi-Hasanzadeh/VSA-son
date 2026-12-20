@@ -8,7 +8,7 @@ Bu repozitoriyada C++ dilində hazırlanmış praktiki nümunələr və təcili 
 | --- | --- | --- |
 | Xətti struktur | [VSA-LAB1](VSA-LAB1/) | Biristiqamətli əlaqəli siyahıda əlavəetmə, silmə və axtarış. |
 | Rekursiya və çeşidləmə | [Merge Sort](Merge-Sort/) | Massivi rekursiv olaraq hissələrə ayıran və sabit qaydada birləşdirən çeşidləmə alqoritmi. |
-| Axtarış | [İkili axtarış](Binary-Search/) | Sıralanmış massivdə dəyərin ilk indeksinin tapılması. |
+| Axtarış və heş | [İkili axtarış](Binary-Search/) və [VSA-LAB4](VSA-LAB4/) | Sıralanmış massivdə ilk indeksin tapılması və ISBN üzrə həş cədvəli. |
 | Qeyri-xətti struktur | [BST](BST/) | İkili axtarış ağacında əlavəetmə, axtarış və açarların artan sıra ilə çıxarılması. |
 
 ### Xətti strukturlar üzrə laboratoriya işləri
@@ -31,6 +31,10 @@ Bu üç nümunə VSA repozitoriyasının `include` budağından götürülüb.
 - [Avtobus nümunəsi](VSA-LAB3/VSA%20LAB3%20avtobus.cpp) iki növbədən istifadə edir. Yaşı 65-dən yuxarı olan sərnişinlər əvvəl minirlər. Hər növbə daxilində gəliş sırası qorunur.
 
 Hər iki nümunə C++ dilində `std::queue` ilə yazılıb. Aptekdə vahid gəliş sırası tətbiq edilir, avtobus dayanacağında isə sərnişinlər əvvəlcə yaşa görə qruplaşdırılır.
+
+### [VSA-LAB4 — Kitabxana kataloqu](VSA-LAB4/)
+
+Birinci tapşırığın Python həlli ISBN üzrə kitab axtarışını, zəncirləmə ilə toqquşmaların həllini və bölmə ilə MAD sıxışdırma üsullarını göstərir.
 
 ## II hissə — Mini-case layihəsi
 
